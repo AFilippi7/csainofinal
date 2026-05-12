@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Retiro de Dinero</title>
+    <link rel="stylesheet" href="estilos2.css">
+    <script src="codigo.js"></script>
+</head>
+<body onload="cargarSaldoRetiro()">
+    <div class="div4" style="display: flex; justify-content: space-between;">
+        <div class="form-section">
+            <h1>Retiro de Dinero</h1>
+            <p>Tu saldo actual es: <span id="saldoRetiro"></span></p>
+            <form id="formRetiro">
+                <p><strong>Nombre</strong> <input type="text" id="nombreRetiro" placeholder="indique su nombre" required></p>
+                <p>Apellido <input type="text" id="apellidoRetiro" placeholder="indique apellido" required></p>
+                <p><u>EDAD</u> <input type="number" id="edadRetiro" min="18" required></p>
+                <p>EMAIL <input type="email" id="emailRetiro" placeholder="Indique su email" required></p>
+                <p>ALIAS <input type="text" id="aliasRetiro" placeholder="Indique su alias" required></p>
+                <p>Ingresa el monto que deseas retirar: <input type="number" id="montoRetiro" min="1" required></p>
+                <button type="button" onclick="confirmarRetiro()">Confirmar Retiro</button>
+            </form>
+            <br>
+            <p id="resultadoRetiro"></p>
+        </div>
+        <div class="map-section">
+            <hr>
+            <p>En caso de necesitar retiro presencial nuestra UBICACION:</p>
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3404.841236072519!2d-64.49968047387873!3d-31.41850002426077!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x942d664240c3a831%3A0x93a50dc54b880a13!2sCasino%20Carlos%20Paz!5e0!3m2!1ses!2sar!4v1778549788217!5m2!1ses!2sar" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+    </div>
+    
+</body>
+</html>

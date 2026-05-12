@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="estilos2.css">
+    <script src="codigo.js"></script>
+    <title>Maquinitas</title>
+</head>
+
+<body onload="cargarSaldo()">
+
+
+
+    <div id="div2" style="margin-left: 300px;">
+    <h1>Tragamonedas</h1>
+    <div class="monto">
+        <p>Saldo: <span id="saldo"></span></p>
+    </div>
+    <div class="maquina">
+  <div class="rodillos">
+    <div id="slot1" class="slot">?</div>
+    <div id="slot2" class="slot">?</div>
+    <div id="slot3" class="slot">?</div>
+  </div>
+  <form>
+    <p>Ingrese su apuesta: <input type="number" id="apuesta" min="1" max="100"></p>
+  </form>
+  <button onclick="girar()">¡Girar!</button>
+  <p id="resultado"></p>
+</div>
+    <button onclick="retirarDinero()">RETIRAR DINERO</button>
+    <br>
+    <p id="resultado3"></p>
+
+
+
+
+
+     
+
+        
+
+
+    </div>
+
+    <div id="div3">
+     <h1 class="nuevo">Ruleta</h1>
+     <div class="monto">
+        <p>Saldo: <span id="saldoRuleta"></span></p>
+    </div>
+
+    <p>Numeros disponibles: 0-36</p>
+    <p>Ingrese su numero: <input type="number" id="numero" min="0" max="36"></p>
+
+     <form>
+        <p>Docenas</p>
+            <select id="docenas">
+                <option value="1">Primera docena (1-12)</option>
+                <option value="2">Segunda docena (13-24)</option>
+                <option value="3">Tercera docena (25-36)</option>
+            </select>
+        </p>
+
+        <p>Pares</p>:
+          <select id="pares">
+            <option value="1">Pares</option>
+            <option value="2">Impares</option>
+          </select>
+
+
+        </p>
+
+         <p>Colores</p>:
+          <select id="colores">
+            <option value="1">Rojo</option>
+            <option value="2">Negro</option>
+            <option value="3">Verde</option>
+
+          </select>
+
+
+        </p>
+
+         <p>Ingrese su apuesta: <input type="number" id="apuesta2" min="1" max="100"></p>
+
+         </form>
+         <p></p>
+         <button onclick="girarRuleta()">GIRAR RULETA</button>
+         <button onclick="retirarDinero()">RETIRAR DINERO</button>
+         <br>
+         <p id="resultado4"></p>
+
+
+         </div>
+
+
+
+</body>
+
+</html>
